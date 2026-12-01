@@ -32,7 +32,7 @@ Total: **17,486** lines of code across **185** files in the top 5 languages.
 ## Release
 
 - **Latest**: `flowrs-tui-v0.17.0` (2026-11-25)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-11-30
 - **Assets in release**: 15
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **17,486** lines of code across **185** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 117 · **Merged PRs**: 607 · **Open PRs**: 7 · **Closed issues**: 97 · **Open issues**: 5 · **Commits**: 737
+- **Releases**: 117 · **Merged PRs**: 610 · **Open PRs**: 5 · **Closed issues**: 97 · **Open issues**: 5 · **Commits**: 740
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 6 | 17 | 3 | 0 | 0 | 17 |
-| last60d | 2026-10-01 | 11 | 27 | 6 | 1 | 0 | 33 |
-| 90d | 2026-09-01 | 16 | 41 | 7 | 2 | 0 | 48 |
-| last180d | 2026-06-03 | 42 | 104 | 7 | 3 | 0 | 134 |
-| 360d | 2025-12-05 | 94 | 263 | 7 | 15 | 4 | 339 |
-| last720d | 2024-12-10 | 100 | 411 | 7 | 36 | 4 | 697 |
+| 30d | 2026-11-01 | 6 | 20 | 1 | 0 | 0 | 20 |
+| last60d | 2026-10-02 | 11 | 30 | 4 | 1 | 0 | 36 |
+| 90d | 2026-09-02 | 16 | 43 | 5 | 2 | 0 | 51 |
+| last180d | 2026-06-04 | 42 | 107 | 5 | 3 | 0 | 137 |
+| 360d | 2025-12-06 | 94 | 266 | 5 | 15 | 4 | 342 |
+| last720d | 2024-12-11 | 100 | 414 | 5 | 36 | 4 | 700 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for flowrs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:40:02Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:29:37Z._
