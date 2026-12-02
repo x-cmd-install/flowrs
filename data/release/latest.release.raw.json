@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 7582976,
       "digest": "sha256:7705981dcc8b8c5508d1fa68126c37360b4c9450a449ee242e4a1fdfbf4c345a",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-11-25T07:59:32Z",
       "updated_at": "2026-11-25T07:59:33Z",
       "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.17.0/flowrs-tui-aarch64-apple-darwin-update"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3412136,
       "digest": "sha256:b8dc10a7948342467c26ba3017f074c7b03193fc02e539816047b7eec52b1ca6",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-11-25T07:59:33Z",
       "updated_at": "2026-11-25T07:59:33Z",
       "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.17.0/flowrs-tui-aarch64-apple-darwin.tar.xz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 106,
       "digest": "sha256:ddb00cf04da0a46076f42cbc4a48398e4886224c330df7ac035e4e1303d3b37c",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-25T07:59:33Z",
       "updated_at": "2026-11-25T07:59:33Z",
       "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.17.0/flowrs-tui-aarch64-apple-darwin.tar.xz.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 58247,
       "digest": "sha256:944fc9e08ceeded613b2fd5e187849e9b39896d3e8a197c9dfdc066f46f68aa0",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-11-25T07:59:33Z",
       "updated_at": "2026-11-25T07:59:33Z",
       "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.17.0/flowrs-tui-installer.sh"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 8564876,
       "digest": "sha256:0061c7a38e97ed0f4e8c5fb295a0a4f638fd4592b5ec3e87cc7f193993508f17",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-11-25T07:59:33Z",
       "updated_at": "2026-11-25T07:59:34Z",
       "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.17.0/flowrs-tui-x86_64-apple-darwin-update"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3561624,
       "digest": "sha256:8cfe51b902abf0b748e8d8c4231d5dc9c93452378e7c4a6bddd4a74f4af169c1",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-25T07:59:34Z",
       "updated_at": "2026-11-25T07:59:39Z",
       "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.17.0/flowrs-tui-x86_64-apple-darwin.tar.xz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:83464d5ed992f56eae217bca385f4793078ed0262c7a6bb5e9c2872df3297247",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-25T07:59:34Z",
       "updated_at": "2026-11-25T07:59:34Z",
       "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.17.0/flowrs-tui-x86_64-apple-darwin.tar.xz.sha256"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 3877424,
       "digest": "sha256:05a087e22de8a821593f820bc6eda5979f9190e32f7d1990afe885fb03dcdc2f",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-11-25T07:59:34Z",
       "updated_at": "2026-11-25T07:59:34Z",
       "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.17.0/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:90ff846d601b417160d792428272fda090b2a3f341860da80968cca8fca53709",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-25T07:59:34Z",
       "updated_at": "2026-11-25T07:59:35Z",
       "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.17.0/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 399,
       "digest": "sha256:5b918f94addc91193d57e6bb114f97e5888f93f220cfd7b1b2310fd512a5d4d1",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-25T07:59:35Z",
       "updated_at": "2026-11-25T07:59:35Z",
       "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.17.0/sha256.sum"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 81,
       "digest": "sha256:766c5eec0a8cc6428263834e6b32c9ff221147727a7c82dd3dfa26ec2824ea1e",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-25T07:59:35Z",
       "updated_at": "2026-11-25T07:59:35Z",
       "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.17.0/source.tar.gz.sha256"
