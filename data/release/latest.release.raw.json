@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3408896,
       "digest": "sha256:0f05c57b01be5c3d9f00c5dc30b3eafaa4f736820acdd5dc3788e935bac9d365",
-      "download_count": 4,
+      "download_count": 7,
       "created_at": "2026-12-03T07:50:46Z",
       "updated_at": "2026-12-03T07:50:46Z",
       "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.17.1/flowrs-tui-aarch64-apple-darwin.tar.xz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 58247,
       "digest": "sha256:f93b4ac788e5fd39c55827eed3e70fdc07aef6cc003c869b682dfa5c2e8661f1",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-03T07:50:46Z",
       "updated_at": "2026-12-03T07:50:46Z",
       "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.17.1/flowrs-tui-installer.sh"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 3878132,
       "digest": "sha256:a840d0b8763cba12cec77b6d555d509f1d487827c30a038563b9f7c4715c00d4",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-03T07:50:47Z",
       "updated_at": "2026-12-03T07:50:48Z",
       "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.17.1/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz"
