@@ -2,8 +2,8 @@
   srcname: flowrs-bin
   binname: flowrs-bin
   visiblename: flowrs-bin
-  version: 0.17.0
-  origversion: 0.17.0-1
+  version: 0.17.1
+  origversion: 0.17.1-1
   status: newest
   summary: TUI for Apache Airflow
   maintainers:
@@ -13,7 +13,7 @@
 - repo: homebrew
   srcname: flowrs
   visiblename: flowrs
-  version: 0.17.0
+  version: 0.17.1
   origversion: null
   status: newest
   summary: TUI application for Apache Airflow
