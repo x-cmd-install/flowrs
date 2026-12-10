@@ -47,12 +47,12 @@ x install flowrs
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 6 | 16 | 2 | 0 | 0 | 20 |
-| last60d | 2026-10-10 | 9 | 31 | 5 | 1 | 0 | 33 |
-| 90d | 2026-09-10 | 12 | 40 | 5 | 2 | 0 | 47 |
-| last180d | 2026-06-12 | 43 | 102 | 6 | 3 | 0 | 138 |
-| 360d | 2025-12-14 | 94 | 253 | 6 | 15 | 4 | 318 |
-| last720d | 2024-12-19 | 100 | 413 | 6 | 32 | 4 | 695 |
+| 30d | 2026-11-10 | 6 | 16 | 2 | 0 | 0 | 20 |
+| last60d | 2026-10-11 | 9 | 31 | 2 | 1 | 0 | 33 |
+| 90d | 2026-09-11 | 12 | 40 | 5 | 2 | 0 | 47 |
+| last180d | 2026-06-13 | 43 | 102 | 6 | 3 | 0 | 138 |
+| 360d | 2025-12-15 | 89 | 253 | 6 | 15 | 4 | 318 |
+| last720d | 2024-12-20 | 100 | 413 | 6 | 32 | 4 | 695 |
 
 ## Release 资产
 
@@ -74,14 +74,6 @@ x install flowrs
 | [source.tar.gz](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.17.1/source.tar.gz) | 8.4 MiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.17.1/source.tar.gz.sha256) | 81 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/flowrs) 上共有 **3** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.17.1` | ✅ latest |
-
 ## 改进这些数据
 
 flowrs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `flowrs` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -91,4 +83,4 @@ flowrs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T11:37:19Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T14:58:50Z._
