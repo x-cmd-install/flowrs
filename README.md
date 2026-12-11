@@ -47,12 +47,12 @@ Total: **17,486** lines of code across **185** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 6 | 16 | 2 | 0 | 0 | 20 |
-| last60d | 2026-10-11 | 9 | 31 | 2 | 1 | 0 | 33 |
-| 90d | 2026-09-11 | 12 | 40 | 5 | 2 | 0 | 47 |
-| last180d | 2026-06-13 | 43 | 102 | 6 | 3 | 0 | 138 |
-| 360d | 2025-12-15 | 89 | 253 | 6 | 15 | 4 | 318 |
-| last720d | 2024-12-20 | 100 | 413 | 6 | 32 | 4 | 695 |
+| 30d | 2026-11-11 | 6 | 16 | 2 | 0 | 0 | 20 |
+| last60d | 2026-10-12 | 9 | 30 | 2 | 1 | 0 | 33 |
+| 90d | 2026-09-12 | 12 | 40 | 5 | 2 | 0 | 47 |
+| last180d | 2026-06-14 | 43 | 102 | 6 | 3 | 0 | 138 |
+| 360d | 2025-12-16 | 89 | 253 | 6 | 15 | 4 | 318 |
+| last720d | 2024-12-21 | 100 | 413 | 6 | 31 | 4 | 695 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for flowrs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:58:49Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:02:12Z._
