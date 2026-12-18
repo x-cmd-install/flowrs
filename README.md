@@ -47,12 +47,12 @@ Total: **19,694** lines of code across **154** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 10 | 30 | 4 | 0 | 0 | 43 |
-| last60d | 2026-10-18 | 13 | 49 | 4 | 1 | 0 | 59 |
-| 90d | 2026-09-18 | 16 | 63 | 4 | 2 | 0 | 78 |
-| last180d | 2026-06-20 | 44 | 125 | 5 | 3 | 0 | 161 |
-| 360d | 2025-12-22 | 89 | 257 | 5 | 11 | 3 | 328 |
-| last720d | 2024-12-27 | 100 | 433 | 5 | 31 | 3 | 733 |
+| 30d | 2026-11-18 | 8 | 30 | 4 | 0 | 0 | 43 |
+| last60d | 2026-10-19 | 13 | 47 | 4 | 1 | 0 | 59 |
+| 90d | 2026-09-19 | 16 | 63 | 4 | 2 | 0 | 78 |
+| last180d | 2026-06-21 | 44 | 125 | 5 | 3 | 0 | 161 |
+| 360d | 2025-12-23 | 89 | 257 | 5 | 11 | 3 | 328 |
+| last720d | 2024-12-28 | 100 | 430 | 5 | 31 | 3 | 733 |
 
 ## Release assets
 
@@ -74,14 +74,6 @@ Total: **19,694** lines of code across **154** files in the top 5 languages.
 | [source.tar.gz](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.1/source.tar.gz) | 8.4 MiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.1/source.tar.gz.sha256) | 81 B | `other` |
 
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/flowrs). **2** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.18.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for flowrs lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `flowrs` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +83,4 @@ Install metadata for flowrs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:57:27Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:24:37Z._
