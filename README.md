@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-Flowrs is a TUI application for Apache Airflow that allows you to monitor, inspect and trigger Airflow DAGs from the comforts of your terminal.
+k9s-style terminal UI for Apache Airflow: monitor DAGs, runs, task and logs across self-hosted Airflow, MWAA, Composer and Astronomer.
 
 [![x-cmd/install — flowrs Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/flowrs.svg)](https://x-cmd.com/install/flowrs)
 
@@ -37,7 +37,7 @@ Total: **19,694** lines of code across **154** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 178 · **Forks**: 21 · **Open issues**: 102 · **Contributors**: 12
+- **Stars**: 179 · **Forks**: 21 · **Open issues**: 102 · **Contributors**: 12
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **19,694** lines of code across **154** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 8 | 30 | 4 | 0 | 0 | 43 |
-| last60d | 2026-10-20 | 13 | 46 | 4 | 0 | 0 | 59 |
-| 90d | 2026-09-20 | 16 | 63 | 4 | 2 | 0 | 78 |
-| last180d | 2026-06-22 | 44 | 120 | 5 | 3 | 0 | 161 |
-| 360d | 2025-12-24 | 89 | 257 | 5 | 11 | 3 | 328 |
-| last720d | 2024-12-29 | 100 | 430 | 5 | 31 | 3 | 722 |
+| 30d | 2026-11-20 | 8 | 30 | 4 | 0 | 0 | 43 |
+| last60d | 2026-10-21 | 12 | 46 | 4 | 0 | 0 | 59 |
+| 90d | 2026-09-21 | 16 | 59 | 4 | 2 | 0 | 78 |
+| last180d | 2026-06-23 | 43 | 120 | 5 | 3 | 0 | 161 |
+| 360d | 2025-12-25 | 89 | 257 | 5 | 11 | 3 | 328 |
+| last720d | 2024-12-30 | 100 | 430 | 5 | 31 | 3 | 722 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for flowrs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:14:08Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:01:46Z._

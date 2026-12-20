@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-Flowrs is a TUI application for Apache Airflow that allows you to monitor, inspect and trigger Airflow DAGs from the comforts of your terminal.
+k9s-style terminal UI for Apache Airflow: monitor DAGs, runs, task and logs across self-hosted Airflow, MWAA, Composer and Astronomer.
 
 [![x-cmd/install — flowrs Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/flowrs.svg?lang=zh)](https://x-cmd.com/install/flowrs)
 
@@ -37,7 +37,7 @@ x install flowrs
 
 ## 流行度
 
-- **Star**: 178 · **Fork**: 21 · **开放 issue**: 102 · **贡献者**: 12
+- **Star**: 179 · **Fork**: 21 · **开放 issue**: 102 · **贡献者**: 12
 
 ## 累计统计
 
@@ -47,12 +47,12 @@ x install flowrs
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 8 | 30 | 4 | 0 | 0 | 43 |
-| last60d | 2026-10-20 | 13 | 46 | 4 | 0 | 0 | 59 |
-| 90d | 2026-09-20 | 16 | 63 | 4 | 2 | 0 | 78 |
-| last180d | 2026-06-22 | 44 | 120 | 5 | 3 | 0 | 161 |
-| 360d | 2025-12-24 | 89 | 257 | 5 | 11 | 3 | 328 |
-| last720d | 2024-12-29 | 100 | 430 | 5 | 31 | 3 | 722 |
+| 30d | 2026-11-20 | 8 | 30 | 4 | 0 | 0 | 43 |
+| last60d | 2026-10-21 | 12 | 46 | 4 | 0 | 0 | 59 |
+| 90d | 2026-09-21 | 16 | 59 | 4 | 2 | 0 | 78 |
+| last180d | 2026-06-23 | 43 | 120 | 5 | 3 | 0 | 161 |
+| 360d | 2025-12-25 | 89 | 257 | 5 | 11 | 3 | 328 |
+| last720d | 2024-12-30 | 100 | 430 | 5 | 31 | 3 | 722 |
 
 ## Release 资产
 
@@ -83,4 +83,4 @@ flowrs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T05:14:09Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T05:01:46Z._
