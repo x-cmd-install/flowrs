@@ -14,11 +14,11 @@ x install flowrs
 
 ## Code insight
 
-Total: **19,694** lines of code across **154** files in the top 5 languages.
+Total: **20,056** lines of code across **154** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 18,682 | 577 | 2,434 | 136 |
+| Rust | 19,044 | 585 | 2,413 | 136 |
 | Hcl | 535 | 37 | 102 | 9 |
 | Toml | 225 | 34 | 28 | 7 |
 | Yaml | 209 | 68 | 11 | 1 |
@@ -31,48 +31,48 @@ Total: **19,694** lines of code across **154** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `flowrs-tui-v0.18.1` (2026-12-14)
-- **Last commit**: 2026-12-14
+- **Latest**: `flowrs-tui-v0.18.2` (2026-12-20)
+- **Last commit**: 2026-12-20
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 179 · **Forks**: 21 · **Open issues**: 102 · **Contributors**: 12
+- **Stars**: 179 · **Forks**: 21 · **Open issues**: 106 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 122 · **Merged PRs**: 634 · **Open PRs**: 5 · **Closed issues**: 98 · **Open issues**: 4 · **Commits**: 782
+- **Releases**: 123 · **Merged PRs**: 639 · **Open PRs**: 4 · **Closed issues**: 102 · **Open issues**: 4 · **Commits**: 790
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 8 | 30 | 4 | 0 | 0 | 43 |
-| last60d | 2026-10-21 | 12 | 46 | 4 | 0 | 0 | 59 |
-| 90d | 2026-09-21 | 16 | 59 | 4 | 2 | 0 | 78 |
-| last180d | 2026-06-23 | 43 | 120 | 5 | 3 | 0 | 161 |
-| 360d | 2025-12-25 | 89 | 257 | 5 | 11 | 3 | 328 |
-| last720d | 2024-12-30 | 100 | 430 | 5 | 31 | 3 | 722 |
+| 30d | 2026-11-21 | 9 | 35 | 3 | 4 | 0 | 41 |
+| last60d | 2026-10-22 | 13 | 51 | 3 | 4 | 0 | 61 |
+| 90d | 2026-09-22 | 17 | 64 | 3 | 6 | 0 | 80 |
+| last180d | 2026-06-24 | 44 | 125 | 4 | 7 | 0 | 163 |
+| 360d | 2025-12-26 | 90 | 262 | 4 | 15 | 3 | 327 |
+| last720d | 2024-12-31 | 100 | 435 | 4 | 35 | 3 | 730 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [dist-manifest.json](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.1/dist-manifest.json) | 15.9 KiB | `other` |
-| [flowrs-tui-aarch64-apple-darwin-update](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.1/flowrs-tui-aarch64-apple-darwin-update) | 7.2 MiB | `native/darwin/arm64` |
-| [flowrs-tui-aarch64-apple-darwin.tar.xz](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.1/flowrs-tui-aarch64-apple-darwin.tar.xz) | 3.1 MiB | `native/darwin/arm64` |
-| [flowrs-tui-aarch64-apple-darwin.tar.xz.sha256](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.1/flowrs-tui-aarch64-apple-darwin.tar.xz.sha256) | 106 B | `native/darwin/arm64` |
-| [flowrs-tui-installer.sh](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.1/flowrs-tui-installer.sh) | 56.9 KiB | `other` |
-| [flowrs-tui-x86_64-apple-darwin-update](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.1/flowrs-tui-x86_64-apple-darwin-update) | 8.2 MiB | `native/darwin/x64` |
-| [flowrs-tui-x86_64-apple-darwin.tar.xz](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.1/flowrs-tui-x86_64-apple-darwin.tar.xz) | 3.2 MiB | `native/darwin/x64` |
-| [flowrs-tui-x86_64-apple-darwin.tar.xz.sha256](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.1/flowrs-tui-x86_64-apple-darwin.tar.xz.sha256) | 105 B | `native/darwin/x64` |
-| [flowrs-tui-x86_64-unknown-linux-gnu-update](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.1/flowrs-tui-x86_64-unknown-linux-gnu-update) | 9.0 MiB | `native/linux/x64/glibc` |
-| [flowrs-tui-x86_64-unknown-linux-gnu.tar.xz](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.1/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz) | 3.5 MiB | `native/linux/x64/glibc` |
-| [flowrs-tui-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.1/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz.sha256) | 110 B | `native/linux/x64/glibc` |
-| [flowrs.rb](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.1/flowrs.rb) | 2.0 KiB | `other` |
-| [sha256.sum](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.1/sha256.sum) | 399 B | `other` |
-| [source.tar.gz](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.1/source.tar.gz) | 8.4 MiB | `native/unknown` |
-| [source.tar.gz.sha256](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.1/source.tar.gz.sha256) | 81 B | `other` |
+| [dist-manifest.json](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.2/dist-manifest.json) | 16.6 KiB | `other` |
+| [flowrs-tui-aarch64-apple-darwin-update](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.2/flowrs-tui-aarch64-apple-darwin-update) | 7.2 MiB | `native/darwin/arm64` |
+| [flowrs-tui-aarch64-apple-darwin.tar.xz](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.2/flowrs-tui-aarch64-apple-darwin.tar.xz) | 3.1 MiB | `native/darwin/arm64` |
+| [flowrs-tui-aarch64-apple-darwin.tar.xz.sha256](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.2/flowrs-tui-aarch64-apple-darwin.tar.xz.sha256) | 106 B | `native/darwin/arm64` |
+| [flowrs-tui-installer.sh](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.2/flowrs-tui-installer.sh) | 56.9 KiB | `other` |
+| [flowrs-tui-x86_64-apple-darwin-update](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.2/flowrs-tui-x86_64-apple-darwin-update) | 8.2 MiB | `native/darwin/x64` |
+| [flowrs-tui-x86_64-apple-darwin.tar.xz](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.2/flowrs-tui-x86_64-apple-darwin.tar.xz) | 3.2 MiB | `native/darwin/x64` |
+| [flowrs-tui-x86_64-apple-darwin.tar.xz.sha256](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.2/flowrs-tui-x86_64-apple-darwin.tar.xz.sha256) | 105 B | `native/darwin/x64` |
+| [flowrs-tui-x86_64-unknown-linux-gnu-update](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.2/flowrs-tui-x86_64-unknown-linux-gnu-update) | 9.0 MiB | `native/linux/x64/glibc` |
+| [flowrs-tui-x86_64-unknown-linux-gnu.tar.xz](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.2/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz) | 3.5 MiB | `native/linux/x64/glibc` |
+| [flowrs-tui-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.2/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz.sha256) | 110 B | `native/linux/x64/glibc` |
+| [flowrs.rb](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.2/flowrs.rb) | 2.0 KiB | `other` |
+| [sha256.sum](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.2/sha256.sum) | 399 B | `other` |
+| [source.tar.gz](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.2/source.tar.gz) | 8.4 MiB | `native/unknown` |
+| [source.tar.gz.sha256](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.2/source.tar.gz.sha256) | 81 B | `other` |
 
 ## Improve this data
 
@@ -83,4 +83,4 @@ Install metadata for flowrs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:01:46Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:41:34Z._
