@@ -14,13 +14,13 @@ x install flowrs
 
 ## Code insight
 
-Total: **20,056** lines of code across **154** files in the top 5 languages.
+Total: **20,067** lines of code across **154** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 19,044 | 585 | 2,413 | 136 |
+| Rust | 19,042 | 585 | 2,413 | 136 |
 | Hcl | 535 | 37 | 102 | 9 |
-| Toml | 225 | 34 | 28 | 7 |
+| Toml | 225 | 31 | 28 | 7 |
 | Yaml | 209 | 68 | 11 | 1 |
 | Svg | 28 | 0 | 0 | 1 |
 
@@ -32,27 +32,27 @@ Total: **20,056** lines of code across **154** files in the top 5 languages.
 ## Release
 
 - **Latest**: `flowrs-tui-v0.18.2` (2026-12-20)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-22
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 179 · **Forks**: 21 · **Open issues**: 106 · **Contributors**: 12
+- **Stars**: 179 · **Forks**: 21 · **Open issues**: 107 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 123 · **Merged PRs**: 639 · **Open PRs**: 4 · **Closed issues**: 102 · **Open issues**: 4 · **Commits**: 790
+- **Releases**: 123 · **Merged PRs**: 644 · **Open PRs**: 6 · **Closed issues**: 102 · **Open issues**: 5 · **Commits**: 798
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 9 | 35 | 3 | 4 | 0 | 41 |
-| last60d | 2026-10-22 | 13 | 51 | 3 | 4 | 0 | 61 |
-| 90d | 2026-09-22 | 17 | 64 | 3 | 6 | 0 | 80 |
-| last180d | 2026-06-24 | 44 | 125 | 4 | 7 | 0 | 163 |
-| 360d | 2025-12-26 | 90 | 262 | 4 | 15 | 3 | 327 |
-| last720d | 2024-12-31 | 100 | 435 | 4 | 35 | 3 | 730 |
+| 30d | 2026-11-22 | 9 | 40 | 5 | 4 | 1 | 46 |
+| last60d | 2026-10-23 | 13 | 56 | 5 | 4 | 1 | 66 |
+| 90d | 2026-09-23 | 17 | 69 | 5 | 6 | 1 | 85 |
+| last180d | 2026-06-25 | 44 | 130 | 6 | 7 | 1 | 168 |
+| 360d | 2025-12-27 | 90 | 267 | 6 | 14 | 4 | 332 |
+| last720d | 2025-01-01 | 100 | 440 | 6 | 35 | 4 | 738 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for flowrs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:41:34Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:46:40Z._
