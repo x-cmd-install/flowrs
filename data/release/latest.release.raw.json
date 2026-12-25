@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/494823174",
-  "assets_url": "https://api.github.com/repos/jvanbuel/flowrs/releases/494823174/assets",
-  "upload_url": "https://uploads.github.com/repos/jvanbuel/flowrs/releases/494823174/assets{?name,label}",
-  "html_url": "https://github.com/jvanbuel/flowrs/releases/tag/flowrs-tui-v0.18.4",
-  "id": 494823174,
+  "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/496518798",
+  "assets_url": "https://api.github.com/repos/jvanbuel/flowrs/releases/496518798/assets",
+  "upload_url": "https://uploads.github.com/repos/jvanbuel/flowrs/releases/496518798/assets{?name,label}",
+  "html_url": "https://github.com/jvanbuel/flowrs/releases/tag/flowrs-tui-v0.18.6",
+  "id": 496518798,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,57 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOIyKbPs4dfmcG",
-  "tag_name": "flowrs-tui-v0.18.4",
-  "target_commitish": "788da76a711db54079c23aeb8f41563790cb97fb",
-  "name": "0.18.4 - 2026-12-23",
+  "node_id": "RE_kwDOIyKbPs4dmEaO",
+  "tag_name": "flowrs-tui-v0.18.6",
+  "target_commitish": "acc54317f9cf9c1f030e552bd1a845057757b723",
+  "name": "0.18.6 - 2026-12-24",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-23T15:31:30Z",
-  "updated_at": "2026-12-23T15:43:23Z",
-  "published_at": "2026-12-23T15:43:23Z",
+  "created_at": "2026-12-24T19:01:07Z",
+  "updated_at": "2026-12-24T19:16:46Z",
+  "published_at": "2026-12-24T19:16:46Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/928881518",
-      "id": 928881518,
-      "node_id": "RA_kwDOIyKbPs43XZtu",
-      "name": "dist-manifest.json",
-      "label": "",
-      "uploader": {
-        "login": "github-actions[bot]",
-        "id": 41898282,
-        "node_id": "MDM6Qm90NDE4OTgyODI=",
-        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
-        "html_url": "https://github.com/apps/github-actions",
-        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
-        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
-        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
-        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
-        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
-        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
-        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
-        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
-        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
-        "type": "Bot",
-        "user_view_type": "public",
-        "site_admin": false
-      },
-      "content_type": "application/json",
-      "state": "uploaded",
-      "size": 18463,
-      "digest": "sha256:1ee19d1b6d4abd2cbc6ed16bbe1ad3b75237e0c914ce218d6edce82f1ee542ef",
-      "download_count": 2,
-      "created_at": "2026-12-23T15:43:19Z",
-      "updated_at": "2026-12-23T15:43:20Z",
-      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/dist-manifest.json"
-    },
-    {
-      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/928881505",
-      "id": 928881505,
-      "node_id": "RA_kwDOIyKbPs43XZth",
+      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/936314565",
+      "id": 936314565,
+      "node_id": "RA_kwDOIyKbPs43zwbF",
       "name": "flowrs-tui-aarch64-apple-darwin-update",
       "label": "",
       "uploader": {
@@ -104,14 +68,14 @@
       "size": 7582976,
       "digest": "sha256:7705981dcc8b8c5508d1fa68126c37360b4c9450a449ee242e4a1fdfbf4c345a",
       "download_count": 0,
-      "created_at": "2026-12-23T15:43:19Z",
-      "updated_at": "2026-12-23T15:43:20Z",
-      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-aarch64-apple-darwin-update"
+      "created_at": "2026-12-24T19:16:38Z",
+      "updated_at": "2026-12-24T19:16:40Z",
+      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-aarch64-apple-darwin-update"
     },
     {
-      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/928881513",
-      "id": 928881513,
-      "node_id": "RA_kwDOIyKbPs43XZtp",
+      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/936314560",
+      "id": 936314560,
+      "node_id": "RA_kwDOIyKbPs43zwbA",
       "name": "flowrs-tui-aarch64-apple-darwin.tar.xz",
       "label": "",
       "uploader": {
@@ -137,17 +101,17 @@
       },
       "content_type": "application/x-xz",
       "state": "uploaded",
-      "size": 2966224,
-      "digest": "sha256:e63135e5200afb79e4e62fdb976c33b31120bb33865d26a5e5696e9019f41dc4",
+      "size": 2975056,
+      "digest": "sha256:a9663e6311ee4fbd9738a41beb28e6277e64c0b0d97f399947f914d2ea8c20cf",
       "download_count": 5,
-      "created_at": "2026-12-23T15:43:19Z",
-      "updated_at": "2026-12-23T15:43:21Z",
-      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-aarch64-apple-darwin.tar.xz"
+      "created_at": "2026-12-24T19:16:38Z",
+      "updated_at": "2026-12-24T19:16:39Z",
+      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-aarch64-apple-darwin.tar.xz"
     },
     {
-      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/928881515",
-      "id": 928881515,
-      "node_id": "RA_kwDOIyKbPs43XZtr",
+      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/936314563",
+      "id": 936314563,
+      "node_id": "RA_kwDOIyKbPs43zwbD",
       "name": "flowrs-tui-aarch64-apple-darwin.tar.xz.sha256",
       "label": "",
       "uploader": {
@@ -174,16 +138,16 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 106,
-      "digest": "sha256:0f33dfcb8907e949773312135b3580e0c02e390871f6bd69f68c60c7a10f0513",
+      "digest": "sha256:37cce16b6cce985082a401c411415e311ae088a4c48aea0ef864f40bdfd6ffb0",
       "download_count": 2,
-      "created_at": "2026-12-23T15:43:19Z",
-      "updated_at": "2026-12-23T15:43:20Z",
-      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-aarch64-apple-darwin.tar.xz.sha256"
+      "created_at": "2026-12-24T19:16:38Z",
+      "updated_at": "2026-12-24T19:16:39Z",
+      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-aarch64-apple-darwin.tar.xz.sha256"
     },
     {
-      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/928881512",
-      "id": 928881512,
-      "node_id": "RA_kwDOIyKbPs43XZto",
+      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/936314564",
+      "id": 936314564,
+      "node_id": "RA_kwDOIyKbPs43zwbE",
       "name": "flowrs-tui-installer.sh",
       "label": "",
       "uploader": {
@@ -210,16 +174,16 @@
       "content_type": "application/x-shellscript",
       "state": "uploaded",
       "size": 58247,
-      "digest": "sha256:c6ccd69c542d47a376a17b409ea4ce14580b0e9d23f52eee4f72c98f7ffe47d8",
-      "download_count": 4,
-      "created_at": "2026-12-23T15:43:19Z",
-      "updated_at": "2026-12-23T15:43:20Z",
-      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-installer.sh"
+      "digest": "sha256:3438f24c2e2aa79d0a756690c349b0d32b8737484686bb909b02ef4269d28d5d",
+      "download_count": 1,
+      "created_at": "2026-12-24T19:16:38Z",
+      "updated_at": "2026-12-24T19:16:39Z",
+      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-installer.sh"
     },
     {
-      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/928881597",
-      "id": 928881597,
-      "node_id": "RA_kwDOIyKbPs43XZu9",
+      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/936314562",
+      "id": 936314562,
+      "node_id": "RA_kwDOIyKbPs43zwbC",
       "name": "flowrs-tui-x86_64-apple-darwin-update",
       "label": "",
       "uploader": {
@@ -248,14 +212,14 @@
       "size": 8564876,
       "digest": "sha256:0061c7a38e97ed0f4e8c5fb295a0a4f638fd4592b5ec3e87cc7f193993508f17",
       "download_count": 0,
-      "created_at": "2026-12-23T15:43:20Z",
-      "updated_at": "2026-12-23T15:43:21Z",
-      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-x86_64-apple-darwin-update"
+      "created_at": "2026-12-24T19:16:38Z",
+      "updated_at": "2026-12-24T19:16:39Z",
+      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-x86_64-apple-darwin-update"
     },
     {
-      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/928881604",
-      "id": 928881604,
-      "node_id": "RA_kwDOIyKbPs43XZvE",
+      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/936314609",
+      "id": 936314609,
+      "node_id": "RA_kwDOIyKbPs43zwbx",
       "name": "flowrs-tui-x86_64-apple-darwin.tar.xz",
       "label": "",
       "uploader": {
@@ -281,17 +245,17 @@
       },
       "content_type": "application/x-xz",
       "state": "uploaded",
-      "size": 3107012,
-      "digest": "sha256:e967ad5dba8d27fcc887b397c70924bdd947b5c565325ac574448ee565d718db",
+      "size": 3114284,
+      "digest": "sha256:7e06f3c8bb32d70f96b8209c0796a9c649cfae46add25e22de3e91f77284cdd4",
       "download_count": 4,
-      "created_at": "2026-12-23T15:43:20Z",
-      "updated_at": "2026-12-23T15:43:21Z",
-      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-x86_64-apple-darwin.tar.xz"
+      "created_at": "2026-12-24T19:16:39Z",
+      "updated_at": "2026-12-24T19:16:46Z",
+      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-x86_64-apple-darwin.tar.xz"
     },
     {
-      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/928881600",
-      "id": 928881600,
-      "node_id": "RA_kwDOIyKbPs43XZvA",
+      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/936314615",
+      "id": 936314615,
+      "node_id": "RA_kwDOIyKbPs43zwb3",
       "name": "flowrs-tui-x86_64-apple-darwin.tar.xz.sha256",
       "label": "",
       "uploader": {
@@ -318,16 +282,16 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 105,
-      "digest": "sha256:7c2219f530b2c81666064f6d1729e2dde10ef7d253831b89b306f6fdd30d3f71",
+      "digest": "sha256:f2c5bf8ae60cb09ff31bc7f6bba6f9ce780f8272a4bfa3cec95f4e8891fbd5da",
       "download_count": 2,
-      "created_at": "2026-12-23T15:43:20Z",
-      "updated_at": "2026-12-23T15:43:20Z",
-      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-x86_64-apple-darwin.tar.xz.sha256"
+      "created_at": "2026-12-24T19:16:39Z",
+      "updated_at": "2026-12-24T19:16:40Z",
+      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-x86_64-apple-darwin.tar.xz.sha256"
     },
     {
-      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/928881644",
-      "id": 928881644,
-      "node_id": "RA_kwDOIyKbPs43XZvs",
+      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/936314634",
+      "id": 936314634,
+      "node_id": "RA_kwDOIyKbPs43zwcK",
       "name": "flowrs-tui-x86_64-unknown-linux-gnu-update",
       "label": "",
       "uploader": {
@@ -356,14 +320,14 @@
       "size": 9393328,
       "digest": "sha256:9b88ffabd88441612e2b8399291ef7793196311311c9bc35fae17e41932324bd",
       "download_count": 0,
-      "created_at": "2026-12-23T15:43:21Z",
-      "updated_at": "2026-12-23T15:43:23Z",
-      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-x86_64-unknown-linux-gnu-update"
+      "created_at": "2026-12-24T19:16:40Z",
+      "updated_at": "2026-12-24T19:16:42Z",
+      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-x86_64-unknown-linux-gnu-update"
     },
     {
-      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/928881672",
-      "id": 928881672,
-      "node_id": "RA_kwDOIyKbPs43XZwI",
+      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/936314663",
+      "id": 936314663,
+      "node_id": "RA_kwDOIyKbPs43zwcn",
       "name": "flowrs-tui-x86_64-unknown-linux-gnu.tar.xz",
       "label": "",
       "uploader": {
@@ -389,17 +353,17 @@
       },
       "content_type": "application/x-xz",
       "state": "uploaded",
-      "size": 3401512,
-      "digest": "sha256:78368819a09a31170c21f85b80fc138dc7b08b8e06edd086079775ffb785db4a",
-      "download_count": 4,
-      "created_at": "2026-12-23T15:43:21Z",
-      "updated_at": "2026-12-23T15:43:21Z",
-      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz"
+      "size": 3413284,
+      "digest": "sha256:8fa28080e87571e2fdd95d82e6f1c6f07b2cd3e1d6e12dfa3e93b33af8717f71",
+      "download_count": 7,
+      "created_at": "2026-12-24T19:16:40Z",
+      "updated_at": "2026-12-24T19:16:41Z",
+      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz"
     },
     {
-      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/928881704",
-      "id": 928881704,
-      "node_id": "RA_kwDOIyKbPs43XZwo",
+      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/936314661",
+      "id": 936314661,
+      "node_id": "RA_kwDOIyKbPs43zwcl",
       "name": "flowrs-tui-x86_64-unknown-linux-gnu.tar.xz.sha256",
       "label": "",
       "uploader": {
@@ -426,16 +390,16 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 110,
-      "digest": "sha256:7a5679b855b9ac2cbd487d12f5c2d54232560bd91e239a21d22913dfcdf472bb",
+      "digest": "sha256:7a5b8bf7e82981399274a08a001cafcadf734bffb0b26b2b7704ddd0ff0403f5",
       "download_count": 2,
-      "created_at": "2026-12-23T15:43:21Z",
-      "updated_at": "2026-12-23T15:43:22Z",
-      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz.sha256"
+      "created_at": "2026-12-24T19:16:40Z",
+      "updated_at": "2026-12-24T19:16:40Z",
+      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz.sha256"
     },
     {
-      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/928881719",
-      "id": 928881719,
-      "node_id": "RA_kwDOIyKbPs43XZw3",
+      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/936314705",
+      "id": 936314705,
+      "node_id": "RA_kwDOIyKbPs43zwdR",
       "name": "flowrs.rb",
       "label": "",
       "uploader": {
@@ -462,16 +426,16 @@
       "content_type": "application/x-ruby",
       "state": "uploaded",
       "size": 2063,
-      "digest": "sha256:00e01af5eaf8d5184f006fa18f456141058f9068481a46b19956ea9ffeb6d9dd",
+      "digest": "sha256:a9c16c9a920c4d5b763e0891731a90290cc15bd7afd8e9f50bf85d5e85494725",
       "download_count": 1,
-      "created_at": "2026-12-23T15:43:21Z",
-      "updated_at": "2026-12-23T15:43:22Z",
-      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs.rb"
+      "created_at": "2026-12-24T19:16:40Z",
+      "updated_at": "2026-12-24T19:16:41Z",
+      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs.rb"
     },
     {
-      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/928881743",
-      "id": 928881743,
-      "node_id": "RA_kwDOIyKbPs43XZxP",
+      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/936314718",
+      "id": 936314718,
+      "node_id": "RA_kwDOIyKbPs43zwde",
       "name": "sha256.sum",
       "label": "",
       "uploader": {
@@ -498,16 +462,16 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 399,
-      "digest": "sha256:f3778fde741bc26e2dafb962a385f993be83f5d8bb194fb98a7c9ec2085927d7",
+      "digest": "sha256:cc2307b421c5a2e1aedb82513423309b1f3cb9fc6b6b189fdc134e68fa9b45df",
       "download_count": 2,
-      "created_at": "2026-12-23T15:43:22Z",
-      "updated_at": "2026-12-23T15:43:22Z",
-      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/sha256.sum"
+      "created_at": "2026-12-24T19:16:41Z",
+      "updated_at": "2026-12-24T19:16:41Z",
+      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/sha256.sum"
     },
     {
-      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/928881747",
-      "id": 928881747,
-      "node_id": "RA_kwDOIyKbPs43XZxT",
+      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/936314754",
+      "id": 936314754,
+      "node_id": "RA_kwDOIyKbPs43zweC",
       "name": "source.tar.gz",
       "label": "",
       "uploader": {
@@ -533,17 +497,17 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 8850760,
-      "digest": "sha256:febba64bb05f3d7b258f53405ab7c71bc918197a2958f96c507e66aab921f976",
+      "size": 5929734,
+      "digest": "sha256:0976cd1b8de57218f651634254e154f512dfe755e9a29beeb05040b098515a2a",
       "download_count": 1,
-      "created_at": "2026-12-23T15:43:22Z",
-      "updated_at": "2026-12-23T15:43:23Z",
-      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/source.tar.gz"
+      "created_at": "2026-12-24T19:16:41Z",
+      "updated_at": "2026-12-24T19:16:43Z",
+      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/source.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/928881759",
-      "id": 928881759,
-      "node_id": "RA_kwDOIyKbPs43XZxf",
+      "url": "https://api.github.com/repos/jvanbuel/flowrs/releases/assets/936314762",
+      "id": 936314762,
+      "node_id": "RA_kwDOIyKbPs43zweK",
       "name": "source.tar.gz.sha256",
       "label": "",
       "uploader": {
@@ -570,14 +534,14 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 81,
-      "digest": "sha256:feceb14f55440c4681eb6be6ac497880a0a4850f9af29b9cdeca50900c890728",
+      "digest": "sha256:1cb4d1454181cc59b47bcf39717891172fed4512d896fcc3efc321b73c218f44",
       "download_count": 1,
-      "created_at": "2026-12-23T15:43:22Z",
-      "updated_at": "2026-12-23T15:43:22Z",
-      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/source.tar.gz.sha256"
+      "created_at": "2026-12-24T19:16:41Z",
+      "updated_at": "2026-12-24T19:16:42Z",
+      "browser_download_url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/source.tar.gz.sha256"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/jvanbuel/flowrs/tarball/flowrs-tui-v0.18.4",
-  "zipball_url": "https://api.github.com/repos/jvanbuel/flowrs/zipball/flowrs-tui-v0.18.4",
-  "body": "## Release Notes\n\n### Fixed\n\n- stop fetching a finished log again before it is stored ([#844](https://github.com/jvanbuel/flowrs/pull/844))\n- stop overwriting the config file on quit\n\n### Other\n\n- Pass DAG runs and task instances around as typed keys ([#846](https://github.com/jvanbuel/flowrs/pull/846))\n- Remove view model fields that the TUI never reads ([#845](https://github.com/jvanbuel/flowrs/pull/845))\n- Let the event loop own App instead of sharing it behind a lock ([#842](https://github.com/jvanbuel/flowrs/pull/842))\n- Clean up finished worker tasks while flowrs runs ([#840](https://github.com/jvanbuel/flowrs/pull/840))\n- Update Rust crate aws-smithy-mocks to 0.3 ([#843](https://github.com/jvanbuel/flowrs/pull/843))\n- Give discovered environments a name of their own\n- Show a failed environment launch only on the environments panel\n- Load the first level at startup without waiting for a poll interval\n- Fix opening the browser and the loading indicator\n- List MWAA environments beyond the first page\n- Shorten Airflow 3 log lines and color their level\n- Update postgres Docker tag to v19 ([#823](https://github.com/jvanbuel/flowrs/pull/823))\n- Keep highlighting fast and row counts right on long and emoji lines\n- Draw only the visible part of a log, with its colors\n\n## Install flowrs-tui 0.18.4\n\n### Install prebuilt binaries via shell script\n\n```sh\ncurl --proto '=https' --tlsv1.2 -LsSf https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-installer.sh | sh\n```\n\n### Install prebuilt binaries via Homebrew\n\n```sh\nbrew install jvanbuel/flowrs/flowrs\n```\n\n## Download flowrs-tui 0.18.4\n\n|  File  | Platform | Checksum |\n|--------|----------|----------|\n| [flowrs-tui-aarch64-apple-darwin.tar.xz](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-aarch64-apple-darwin.tar.xz) | Apple Silicon macOS | [checksum](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-aarch64-apple-darwin.tar.xz.sha256) |\n| [flowrs-tui-x86_64-apple-darwin.tar.xz](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-x86_64-apple-darwin.tar.xz) | Intel macOS | [checksum](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-x86_64-apple-darwin.tar.xz.sha256) |\n| [flowrs-tui-x86_64-unknown-linux-gnu.tar.xz](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz) | x64 Linux | [checksum](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.4/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz.sha256) |\n\n\n"
+  "tarball_url": "https://api.github.com/repos/jvanbuel/flowrs/tarball/flowrs-tui-v0.18.6",
+  "zipball_url": "https://api.github.com/repos/jvanbuel/flowrs/zipball/flowrs-tui-v0.18.6",
+  "body": "## Release Notes\n\n### Added\n\n- clearer states, key hints and empty tables ([#870](https://github.com/jvanbuel/flowrs/pull/870))\n- make the tables easier to scan\n\n### Fixed\n\n- log in to Airflow 3 with a username and password\n- show the whole value while editing a trigger parameter\n- select a row when filtering\n- list a queued run without a logical date as the newest\n- keep DAG names visible on narrow terminals\n\n### Other\n\n- re-record the demo GIF ([#871](https://github.com/jvanbuel/flowrs/pull/871))\n- Fix the new Clippy lint in Rust 1.101\n- Do not follow redirects when logging in\n- Keep the cursor and visual selection on their rows while filtering\n\n## Install flowrs-tui 0.18.6\n\n### Install prebuilt binaries via shell script\n\n```sh\ncurl --proto '=https' --tlsv1.2 -LsSf https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-installer.sh | sh\n```\n\n### Install prebuilt binaries via Homebrew\n\n```sh\nbrew install jvanbuel/flowrs/flowrs\n```\n\n## Download flowrs-tui 0.18.6\n\n|  File  | Platform | Checksum |\n|--------|----------|----------|\n| [flowrs-tui-aarch64-apple-darwin.tar.xz](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-aarch64-apple-darwin.tar.xz) | Apple Silicon macOS | [checksum](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-aarch64-apple-darwin.tar.xz.sha256) |\n| [flowrs-tui-x86_64-apple-darwin.tar.xz](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-x86_64-apple-darwin.tar.xz) | Intel macOS | [checksum](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-x86_64-apple-darwin.tar.xz.sha256) |\n| [flowrs-tui-x86_64-unknown-linux-gnu.tar.xz](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz) | x64 Linux | [checksum](https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.6/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz.sha256) |\n\n\n"
 }
